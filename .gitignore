@@ -1,0 +1,17 @@
+# Bytecode & Maven build artifacts
+*.class
+target/
+*.jar
+*.war
+*.ear
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
+hs_err_pid*
