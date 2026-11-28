@@ -20,25 +20,14 @@ Console-based e-commerce management system written in **Java 22**, demonstrating
 
 ## OOP Architecture
 
-```mermaid
-classDiagram
-    class Person {
-        <<abstract>>
-        +String name
-        +Address address
-        +Account account
-    }
-    Person <|-- Admin
-    Person <|-- Customer
-    Person <|-- Seller
-    Customer *-- Cart
-    Customer o-- Order
-    Seller o-- Product
-    Shop o-- Product
-    Shop o-- Order
-    Shop o-- Customer
-    Shop o-- Seller
-    Shop o-- Admin
+```text
+Person (Abstract Base: name, Address, Account)
+  ├── Admin
+  ├── Seller   ──▶ manages listed Product items
+  └── Customer ──▶ owns Cart & places Order
+                     │
+                     ▼
+        Shop (Central Store Registry, Catalog & CLI Coordinator)
 ```
 
 ### Core Classes (`src/main/King's_Mart/`)
